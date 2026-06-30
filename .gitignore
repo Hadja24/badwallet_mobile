@@ -1,45 +1,58 @@
-# Miscellaneous
-*.class
-*.log
-*.pyc
-*.swp
-.DS_Store
-.atom/
-.build/
-.buildlog/
-.history
-.svn/
-.swiftpm/
-migrate_working_dir/
-
-# IntelliJ related
+# Flutter
 *.iml
 *.ipr
 *.iws
 .idea/
-
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
-
-# Flutter/Dart/Pub related
-**/doc/api/
-**/ios/Flutter/.last_build_id
+.DS_Store
+*.sw?
+build/
+*.lock
+pubspec.lock
 .dart_tool/
-.flutter-plugins-dependencies
 .pub-cache/
 .pub/
-/build/
+/generated_plugin_registrant.dart
 /coverage/
+*.pdb
+*.dll
+*.so
+*.dylib
 
-# Symbolication related
-app.*.symbols
+# Android
+android/app/src/main/res/drawable-*/launch_background.xml
+android/app/src/main/res/drawable-*/splash.xml
+android/app/src/main/res/values/values.xml
+android/app/src/main/res/values-night/values.xml
 
-# Obfuscation related
-app.*.map.json
+# iOS
+ios/Flutter/App.framework/
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_assets/
+ios/Podfile.lock
+ios/Pods/
+ios/Runner/GeneratedPluginRegistrant.*
 
-# Android Studio will place build artifacts here
-/android/app/debug
-/android/app/profile
-/android/app/release
+# Firebase
+google-services.json
+GoogleService-Info.plist
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Windows
+windows/flutter/generated_plugin_registrant.cc
+windows/flutter/generated_plugin_registrant.h
+
+# Linux
+linux/flutter/generated_plugin_registrant.cc
+linux/flutter/generated_plugin_registrant.h
+
+# macOS
+macos/Flutter/GeneratedPluginRegistrant.swift
+macos/Flutter/flutter_export_environment.sh
+
+# Web
+web/favicon.png
+web/manifest.json
